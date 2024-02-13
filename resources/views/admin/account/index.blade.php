@@ -38,7 +38,7 @@
                             <p class="text-xs font-weight-bold mb-0" style="text-align: center;">{{$a->email}}</p>
                         </td>
                         <td>
-                            <p class="text-xs font-weight-bold mb-0" style="text-align: center;">{{$a->type}}</p>
+                            <p class="text-xs font-weight-bold mb-0" style="text-align: center;">{{$a->role_name}}</p>
                         </td>
                         <td class="align-middle text-center text-sm d-flex justify-content-center">
                           <a href="{{route('account.edit', $a->id)}}" class="btn btn-primary">Sửa</a>
